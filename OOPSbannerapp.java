@@ -1,18 +1,45 @@
-public class OOPSbannerapp{
+public class OOPSbannerapp {
 
     public static void main(String[] args) {
-		String[] lines= new String[9];
 
-        lines[0]=(String.join(" ","   ***","              ***","      *******","           *****  "));
-        lines[1]=(String.join(" "," **","   **","    **","   **","    **","    **","     **      "));
-        lines[2]=(String.join(" ","**","     **","  **","     **","   **","     **", "  **        "));
-        lines[3]=(String.join(" ","**","     **","  **","     **","   **","    **","     **        "));
-        lines[4]=(String.join(" ","**","     **","  **","     **","    ******","         ***     "));
-        lines[5]=(String.join(" ","**","     **","  **","     **","   **","                **     "));
-		lines[6]=(String.join(" ","**","	 **","   **","     **","   **", "                **     "));
-        lines[7]=(String.join(" "," **","   **","    **","   **","     **","                **		"));
-        lines[8]=(String.join(" ","    ***","            ***","        **","           ******   "));
-		for(String line : lines){
-		System.out.println(line);}
+        String[] banner = {
+                buildO(),
+                buildO(),
+                buildP(),
+                buildS()
+        };
+
+        // Print each character pattern
+        for (String letter : banner) {
+            System.out.println(letter);
+            System.out.println(); // space between letters
+        }
+    }
+
+    // Method to build letter O
+    public static String buildO() {
+        return  " ***** \n" +
+                "*     *\n" +
+                "*     *\n" +
+                "*     *\n" +
+                " ***** ";
+    }
+
+    // Method to build letter P
+    public static String buildP() {
+        return  " ***** \n" +
+                "*     *\n" +
+                " ***** \n" +
+                "*      \n" +
+                "*      ";
+    }
+
+    // Method to build letter S
+    public static String buildS() {
+        return  " ***** \n" +
+                "*      \n" +
+                " ***** \n" +
+                "      *\n" +
+                " ***** ";
     }
 }
